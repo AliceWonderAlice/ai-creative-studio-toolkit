@@ -1,0 +1,6 @@
+{
+  "name": "Demo fictional character",
+  "identity": {"hair": "short black hair", "eyes": "brown", "wardrobe": "navy jacket"},
+  "references": [{"id": "portrait-01", "scope": "facial identity only", "priority": 1}, {"id": "lighting-01", "scope": "lighting only", "priority": 2}],
+  "scene": {"action": "reading a book", "camera": "medium shot", "lighting": "soft window light"}
+}
